@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+
+# 配置和提醒数据（含 token），默认存在代码目录外面，这里再保险一次
+.env
+config.json
+alerts.json
+
+# Windows 双击启动脚本：只在自己电脑上用，服务器版不需要
+pricebot.bat
